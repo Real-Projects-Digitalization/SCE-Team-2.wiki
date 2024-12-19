@@ -1,1 +1,3 @@
 Here we address the problems, how we defined them...
+
+![SCE - Problems](https://github.com/user-attachments/assets/2191124e-f277-400d-9122-d1c75752e133)
