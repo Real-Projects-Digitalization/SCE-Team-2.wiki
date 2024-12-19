@@ -3,5 +3,3 @@ Welcome to the SCE-Team-2 and our product EasyKey
 
 TEXTTTTT
 
-
-![SCE - Problems](https://github.com/user-attachments/assets/2191124e-f277-400d-9122-d1c75752e133)
