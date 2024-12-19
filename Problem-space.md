@@ -4,3 +4,6 @@ We started by thinking of problems, that we have experienced but also that we've
 
 ![SCE - Problems](https://github.com/user-attachments/assets/2191124e-f277-400d-9122-d1c75752e133)
 
+
+
+![SCE - Copy of Brainstorming   Deciding on an Idea](https://github.com/user-attachments/assets/257c7ab0-e0e5-4341-b840-726b883505e3)
