@@ -1,10 +1,8 @@
-# Table of contents
-
 ## Table of contents
 
-1. [Test1](#test1)
-2. [Test2](#test2)
-3. [Test3](#test3)
+1. [Interview guide](#Interview guide)
+2. [5 why's](#5 why's)
+3. [Empathy](#Empathy)
 4. [Test4](#test4)
 
 Here we address the problems, how we defined them...
