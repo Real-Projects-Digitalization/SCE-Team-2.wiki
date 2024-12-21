@@ -2,7 +2,7 @@
 
 ### [Home](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki)
 
-### [Introduction](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Introduction)
+### [Our mission](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Our mission)
 
 ### [Pitchdeck](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Pitchdeck)
 
