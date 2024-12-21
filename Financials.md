@@ -1,4 +1,6 @@
 Having a good product isn't everything, it needs to make money.
+
+## TAM SAM SOM
 ![SCE - TAM SAM SOM-2](https://github.com/user-attachments/assets/4cda938c-34a5-42a8-898a-4006311f0d30)
 
 Having already defined our target demographic we had to narrow it down further.
