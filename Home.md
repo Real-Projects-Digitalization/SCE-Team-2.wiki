@@ -1,5 +1,9 @@
 Welcome to the SCE-Team-2 wiki!
+
+[Link Text](full-URL-of-wiki-page)
+
 # EasyKey Wiki
+
 
 Welcome to the official EasyKey GitHub Wiki! 
 The following pages provide an in-depth overview of EasyKey, exploring its innovation, the challenges it addresses, and its transformative impact on digital access for older adults.
@@ -37,6 +41,8 @@ Limited Digital Literacy:
 * Users need solutions that are accessible without extensive training or prior experience.
 
 * By addressing these challenges, easyKey transforms frustration into empowerment.
+***
+
 
 ### The Product
 
@@ -57,6 +63,8 @@ Safe & Secure:
 Biometric Integration:
 
 * Leveraging fingerprint authentication ensures personal security.
+***
+
 
 ### Key Benefits
 
@@ -79,6 +87,8 @@ All-in-One Capability:
 Empowering Accessibility:
 
 * Designed to welcome users of all skill levels into the digital ecosystem.
+***
+
 
 ### How It Works
 
@@ -89,6 +99,8 @@ Here’s how easyKey integrates simplicity with security:
 * Set Up Quickly: Follow an intuitive wizard to sync accounts and preferences.
 
 * Enjoy Seamless Access: Automatic, secure logins become your new normal.
+***
+
 
 
 ### Roadmap
@@ -108,6 +120,8 @@ Strategic Next Steps
 * Q2 2025: Finalise product development with user feedback.
 
 * Q4 2025: Launch easyKey.
+***
+
 
 ### The Team
 
