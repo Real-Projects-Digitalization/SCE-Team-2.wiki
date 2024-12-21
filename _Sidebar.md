@@ -1,6 +1,6 @@
 ### Table of contents
 
-#### [Home](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki)
+### [Home](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki)
 
 ### [EasyKey](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/EasyKey)
 
