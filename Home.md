@@ -1,16 +1,12 @@
-Welcome to the SCE-Team-2 wiki!
-
-[Link Text](full-URL-of-wiki-page)
-
 # EasyKey Wiki
 
 
-Welcome to the official EasyKey GitHub Wiki! 
+Welcome to the EasyKey Wiki! 
 The following pages provide an in-depth overview of EasyKey, exploring its innovation, the challenges it addresses, and its transformative impact on digital access for older adults.
 
 ## Overview
 
-easyKey is more than a product, it is a mission to bridge the digital divide and empower individuals to interact confidently with technology. By simplifying the complexities of digital access management into a "Plug, Click, Done!" experience, EasyKey revolutionises how people approach security, convenience, and usability.
+EasyKey is more than a product, it is a mission to bridge the digital divide and empower individuals to interact confidently with technology. By simplifying the complexities of digital access management into a "Plug, Click, Done!" experience, EasyKey revolutionises how people approach security, convenience, and usability.
 
 ## Problem Space
 
