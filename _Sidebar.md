@@ -1,6 +1,15 @@
 Table of contents
 
 # [Home](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki)
+## [EasyKey Wiki](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki#easykey-wiki)
+## [Overview](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki#overview)
+## [Problem Space](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki#problem-space)
+## [Why easyKey?](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki#why-easykey)
+## [The Product](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki#the-product)
+## [Key Benefits](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki#key-benefits)
+## [How It Works](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki#how-it-works)
+## [Roadmap](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki#roadmap)
+[The Team](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki#the-team)
 # [EasyKey](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/EasyKey)
 # [Introduction](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Introduction)
 # [Marketing](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Marketing)
