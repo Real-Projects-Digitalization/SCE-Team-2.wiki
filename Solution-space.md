@@ -10,7 +10,15 @@ It was vital to assess our Goal and Subgoals for further progress, the main Goal
 Parallel we also had to go back to the initial problems and address how we might solve said problems.
 ![SCE - Problems Solutions stakeholders](https://github.com/user-attachments/assets/afcf5fd8-b840-4bbe-928c-14bdd244c600)
 
-## sss
+## How might we
+
+with a clear understanding of what is needed we can proceed with the most important aspect, how might we solve it.
+We already established that functioning in an digital world can be a tremendous burden, from this stems our "HMW", which as throughout our entire work progress is reflective of our original goal of simplicity: How might we make using services & accessing devices as easy as possible.
+The solution and further how might we, were established in the next step.
+
+![SCE - How might we](https://github.com/user-attachments/assets/ea9534a2-41e1-4361-8bbc-7a7ec35459f7)
+
+## Solving the how might we.
 The next step was to establish baselines and requirements for our product. 
 We brainstormed what it would require, how it could work and how it works.
 The original concept was a box that stores your password and is connected to the local network and once you enter the key it would unlock all services in your home. Ultimately we decided to skip the middle man and have the key as the sole product.
