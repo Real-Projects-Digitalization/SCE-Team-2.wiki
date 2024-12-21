@@ -1,4 +1,4 @@
-# Inhaltsverzeichnis
+# Table of contents
 
 Here we address the problems, how we defined them...
 
@@ -52,12 +52,12 @@ Questions list:
 
 Following the interviews, our prior assumptions were reaffirmed, passwords are a problem, burden, especially
 
-5 why's
+## 5 why's
 
 ![SCE - 5 Why's](https://github.com/user-attachments/assets/5e2ce4a9-6071-4c36-b24a-4d6e5af24452)
 
 
-Empathy
+## Empathy
 
 now that we understood our demographic, it was vital to really assess how affected they are.
 We sorted quotes but also put our selves in the position of our target group to set a emotional guide.
