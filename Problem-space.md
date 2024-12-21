@@ -66,7 +66,6 @@ We sorted quotes but also put our selves in the position of our target group to 
 
 
 
-![SCE - Problems Solutions stakeholders](https://github.com/user-attachments/assets/afcf5fd8-b840-4bbe-928c-14bdd244c600)
 
 Addressing and defining a target demographic
 how did we decide on old people - old people interviews had most problems
