@@ -3,6 +3,7 @@
 
 Welcome to the EasyKey Wiki! 
 The following pages provide an in-depth overview of EasyKey, exploring its innovation, the challenges it addresses, and its transformative impact on digital access for older adults.
+Use the table of contents to move through the wiki.
 
 ## Overview
 
