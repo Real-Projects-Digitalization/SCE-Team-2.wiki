@@ -6,8 +6,17 @@ We went through multiple options, our first idea was a password manager, with th
 This went through many iterations, NFC solutions, bluetooth, a box that you connect to that unlock all your devices and services,.......
 
 ## Map
+The next step was to
 ![SCE - Problems Solutions stakeholders](https://github.com/user-attachments/assets/afcf5fd8-b840-4bbe-928c-14bdd244c600)
+
+## sss
+The next step was to establish baselines and requirements for our product. 
+We brainstormed what it would require, how it could work and how it works.
+The original concept was a box that stores your password and is connected to the local network and once you enter the key it would unlock all services in your home. Ultimately we decided to skip the middle man and have the key as the sole product.
+
 ![SCE - System map password solution](https://github.com/user-attachments/assets/49e7e505-4f65-472a-9294-d879da1cf87c)
 
 ## UVP
+To sell is to understand what the benefits and reasons to buy EasyKey are.
+The main keypoint were Confidence, Convenience & Simplicity.
 ![SCE - Value proposition-2](https://github.com/user-attachments/assets/4d39aa49-863d-4fb1-8300-a6bb6e51df47)
