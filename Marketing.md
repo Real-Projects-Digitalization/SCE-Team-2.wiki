@@ -8,3 +8,6 @@ We want to focus on Social Media, especially TikTok and Instagram to target a yo
 
 
 
+![social media easykey bild](https://github.com/user-attachments/assets/d84b7c3d-f734-4a88-b2f5-d188e70e44d0)
+
+![easykey social media bild 2](https://github.com/user-attachments/assets/38108f33-53a4-4540-9181-c52a0bf20d92)
