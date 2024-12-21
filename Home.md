@@ -139,5 +139,7 @@ Contact
 Unlock your digital life with easyKey! For questions, feedback, or collaborations, contact us:
 
 Email: ckelly@hm.edu
+email email email email
+
 
 Thank you for joining us on this journey to make technology accessible and secure for everyone!
