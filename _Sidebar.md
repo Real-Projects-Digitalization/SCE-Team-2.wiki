@@ -14,4 +14,7 @@
 ## [Introduction](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Introduction)
 ## [Marketing](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Marketing)
 ## [Problem space](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space)
+### [Interview guide](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space#interview-guide)
+### [5 why's](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space#5-whys)
+### [Empathy](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space#empathy)
 ## [Solution space](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Solution-space)
