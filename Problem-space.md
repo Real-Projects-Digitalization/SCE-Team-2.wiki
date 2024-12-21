@@ -1,5 +1,12 @@
 # Table of contents
 
+## Table of contents
+
+1. [Test1](#test1)
+2. [Test2](#test2)
+3. [Test3](#test3)
+4. [Test4](#test4)
+
 Here we address the problems, how we defined them...
 
 We started by thinking of problems, that we have experienced but also that we've seen others have...
