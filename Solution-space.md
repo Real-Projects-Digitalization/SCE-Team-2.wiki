@@ -6,7 +6,8 @@ We went through multiple options, our first idea was a password manager, with th
 This went through many iterations, NFC solutions, bluetooth, a box that you connect to that unlock all your devices and services,.......
 
 ## Map
-The next step was to
+It was vital to assess our Goal and Subgoals for further progress, the main Goal which is also reflective of our initial Goals was, creating something easy to use whilst at the same time ensuring online security.
+Parallel we also had to go back to the initial problems and address how we might solve said problems.
 ![SCE - Problems Solutions stakeholders](https://github.com/user-attachments/assets/afcf5fd8-b840-4bbe-928c-14bdd244c600)
 
 ## sss
