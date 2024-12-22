@@ -184,6 +184,8 @@ The SOM represents the portion of the SAM EasyKey realistically expects to captu
 
 <img width="318" alt="Screenshot 2024-12-21 at 17 46 56" src="https://github.com/user-attachments/assets/c7914e19-552f-47e5-8ce8-e4d2ccb8da43" />
 
+We based our estimates on average costs to establish a minimum funding amount to keep the company afloat for one year:
+
 * USB-Production cost: 0.50EUR with integrated Fingerprint sensor is a reasonable price for bulk order with overseas production.
 * Rent: Based on average office rent prices in Munich, as a Munich startup it was important to also be located in Munich.
 * Salaries: to stay competitive and maintain a strong workforce 80K p.a for software developers and 40k p.a for customer support personel.
