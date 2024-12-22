@@ -1,9 +1,10 @@
 ![Abouttheteam](https://github.com/user-attachments/assets/d75c5763-81e7-42f9-9a8e-50e47e5caf68)
+***
 Welcome to the SCE-Team-2 and our product EasyKey
 
 Jump to [Team Canvas](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/About-the-team#team-canvas)
 [The Team](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/About-the-team#the-team)
-
+***
 
 ## Team Canvas
 ![SCE - Team Canvas](https://github.com/user-attachments/assets/e12b9feb-73e8-4904-a702-6a4c0d71a1f3)
