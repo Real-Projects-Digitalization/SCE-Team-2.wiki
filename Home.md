@@ -1,4 +1,5 @@
-##  EasyKey Wiki
+![easykeywiki](https://github.com/user-attachments/assets/d697d6d4-0ad8-449c-bd13-96b96ed49d31)
+
 
 
 Welcome to the EasyKey Wiki! 
