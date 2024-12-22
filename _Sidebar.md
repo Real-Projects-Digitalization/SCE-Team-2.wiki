@@ -20,4 +20,4 @@
 
 ### [Marketing](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Marketing)
 
-### [Research](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Research)
+### [Interviews and research](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Interviews-and-research)
