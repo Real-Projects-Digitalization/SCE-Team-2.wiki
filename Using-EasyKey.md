@@ -32,3 +32,5 @@ To understand what steps the user goes through and create a lean journey and add
 ![SCE - Process select password](https://github.com/user-attachments/assets/62802e38-6624-424d-8717-310f8d346730)
 
 
+***
+Jump to the [EasyKey suite](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Technical-requirements) to learn more about the technical specifics and requirements of EasyKey.
