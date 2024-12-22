@@ -54,7 +54,7 @@ EasyKey offers a solution crafted with care, combining advanced technology with 
 
 **Simple Setup:**
 
-* No technical expertise required; plug it in, follow the steps, and start using.
+* No technical expertise required: plug it in, follow the steps, and start using.
 
 **Automatic Login:**
 
