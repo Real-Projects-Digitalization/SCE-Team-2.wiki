@@ -18,3 +18,7 @@ EasyKey is the product derived by the dedicated efforts of SCE-Team-2.
 **Cian Kelly:** Cian's professional experience spans graphic design, strategy consulting, and consultancy work, with a particular focus on Mergers and Acquisitions, specifically in the acquisition and integration phases. His expertise extends to market analysis and definition, identifying and evaluating potential opportunities, and developing financial strategies. Additionally, Cian is highly skilled in process optimisation and lean management, enabling organizations to enhance efficiency and drive sustainable growth. His strong communication abilities allow him to build and foster mutually beneficial relationships, ensuring effective collaboration and impactful outcomes across diverse stakeholders.
 
 **Philip Krieg:** Philip is currently pursuing a degree in Information Systems at the Munich University of Applied Sciences, combining a strong foundation in technology with economic expertise. His professional experience includes a year-long position as a web developer and a working student role in digital analytics, where he honed his problem-solving abilities, communication skills, and the capacity to work effectively in teams. Additionally, his training as a Technical Assistant and qualification as an IT Technician provided him with comprehensive IT knowledge and a focus on applying technical solutions to economic challenges.
+
+
+
+Jump to the [pitchdeck](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Pitchdeck)
