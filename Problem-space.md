@@ -65,9 +65,7 @@ We sorted quotes but also put our selves in the position of our target group to 
 
 
 
-Addressing and defining a target demographic
-how did we decide on old people - old people interviews had most problems
-
-interview results as doc
+In the next chapter we explore how we solved the problem. 
+Jump to the [Solution space](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Solution-space)
 
 
