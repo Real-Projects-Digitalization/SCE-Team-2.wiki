@@ -1,7 +1,7 @@
 ![using](https://github.com/user-attachments/assets/0b13deaa-79af-4b7e-8125-f134e545ec3f)
 
 
-## Set up
+## Setting EasyKey up
 ![11](https://github.com/user-attachments/assets/3a265245-cdf1-49db-b27b-6b86c6dbb711)
 ![12](https://github.com/user-attachments/assets/38af7c5e-31d8-4638-b2f6-c54c887e243e)
 ![13](https://github.com/user-attachments/assets/46e5f074-dabf-427a-b20d-d32762ee5774)
