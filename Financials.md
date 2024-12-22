@@ -16,9 +16,9 @@ The EasyKey impact business model combines a clear and actionable understanding 
 Older adults and individuals with memory challenges struggle with digital systems, limiting access to services, increasing dependence, and exposing them to risks.
 
 **Rationale:**
-Market Need: The problem highlights a clear gap in the market—older adults and cognitively challenged individuals are underserved when it comes to digital accessibility tools.
-Scalability: This demographic is growing rapidly, especially as global populations age (e.g., the UN estimates a sharp increase in the 65+ population).
-High Stakes: Dependence on others for digital tasks is not only inconvenient but can also lead to security vulnerabilities (e.g., password mismanagement), further emphasizing the critical need for solutions like EasyKey.
+* Market Need: The problem highlights a clear gap in the market—older adults and cognitively challenged individuals are underserved when it comes to digital accessibility tools.
+* Scalability: This demographic is growing rapidly, especially as global populations age (e.g., the UN estimates a sharp increase in the 65+ population).
+* High Stakes: Dependence on others for digital tasks is not only inconvenient but can also lead to security vulnerabilities (e.g., password mismanagement), further emphasizing the critical need for solutions like EasyKey.
 
 ### 2. Mission Statement
 To create simple, secure, and familiar technology solutions for older adults and individuals with cognitive challenges.
