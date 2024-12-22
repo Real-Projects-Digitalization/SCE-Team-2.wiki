@@ -12,3 +12,12 @@ We want to focus on Social Media, especially TikTok and Instagram to target a yo
 ![social media easykey bild](https://github.com/user-attachments/assets/d84b7c3d-f734-4a88-b2f5-d188e70e44d0)
 
 ![easykey social media bild 2](https://github.com/user-attachments/assets/38108f33-53a4-4540-9181-c52a0bf20d92)
+
+## Storyboard
+
+to effectively market, we need to understand and create a narrative of the problem our customer faces, in this instance a storyboard is ideal to create said narrative.
+Conveying how easy EasyKey is is vital and empathising the help it provides.
+
+![SCE - storyboard](https://github.com/user-attachments/assets/c04ba64e-f1f6-434e-a8ac-124c536f3b88)
+
+
