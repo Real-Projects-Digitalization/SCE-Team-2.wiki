@@ -5,8 +5,13 @@
 ![14](https://github.com/user-attachments/assets/20940ae5-c33c-4c78-b15e-87dbbd42389e)
 ![15](https://github.com/user-attachments/assets/af10e943-7992-48d2-b557-ef189d27f436)
 ![16](https://github.com/user-attachments/assets/959894ff-14be-403c-955a-5f0a1cac8d55)
-![17](https://github.com/user-attachments/assets/8100f56a-a085-4650-9a84-32b631370c66)
 ![19](https://github.com/user-attachments/assets/af5af9b6-c43b-4c2f-a686-721df7c74f43)
+
+## User account
+
+after having registered and saved some credentials it could look like this, it is important to note that the user would rarely use the software unless they want to add new credentials or change any.
+![17](https://github.com/user-attachments/assets/8100f56a-a085-4650-9a84-32b631370c66)
+
 
 ## Using EasyKey
 
