@@ -8,8 +8,6 @@
 
 ### [Pitchdeck](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Pitchdeck)
 
-### [Financials](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Financials)
-
 ### [Problem space](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space)
 
 ### [Solution space](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Solution-space)
@@ -17,6 +15,8 @@
 ### [Using EasyKey](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Using-EasyKey)
 
 ### [Technical requirements](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Technical-requirements)
+
+### [Financials](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Financials)
 
 ### [Marketing](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Marketing)
 
