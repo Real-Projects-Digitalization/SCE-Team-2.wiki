@@ -33,4 +33,6 @@ Conveying how easy EasyKey is is vital and empathising the help it provides.
 
 ![SCE - storyboard](https://github.com/user-attachments/assets/c04ba64e-f1f6-434e-a8ac-124c536f3b88)
 
-
+***
+Learn more about how we understood our customer.
+Jump to [Interviews and research](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Interviews-and-research)
