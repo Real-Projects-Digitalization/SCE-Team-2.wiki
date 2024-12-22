@@ -4,7 +4,7 @@ Welcome to the EasyKey Wiki!
 The following pages provide an in-depth overview of EasyKey, exploring its innovation, the challenges it addresses, and its transformative impact on digital access for older adults.
 Use the table of contents to move through the wiki. For a more in-depth table of contents unfold the pages in the top right corner.
 
-**Jump to**
+Jump to
 [Overview](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki#overview)
 [Why EasyKey?](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki#why-easykey)
 [The Product](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki#the-product)
