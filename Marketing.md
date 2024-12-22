@@ -1,3 +1,5 @@
+![marketing](https://github.com/user-attachments/assets/b75599e9-574b-4972-b3c6-79feb058d093)
+
 ## Clear Messaging through the Brands name:
 The name "EasyKey" gives off simplicity and usability, which are especially important for older users who feel intimidated by today´s technology. It directly implies that the product simplifies access, through a Key to their digital world.
 
