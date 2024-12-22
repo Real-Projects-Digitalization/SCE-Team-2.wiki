@@ -1,5 +1,3 @@
-Technical requirements for the prototype
-
 # EasyKey Suite: Overview and Technical Specifications
 
 ## 1. Applications and Features
