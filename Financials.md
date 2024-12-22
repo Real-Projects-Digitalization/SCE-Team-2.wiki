@@ -1,4 +1,5 @@
-![Press Release Docs Banner in Blue Pink Bold Style-2](https://github.com/user-attachments/assets/4afcf77a-47ac-4c06-9e16-75d4dd1f81ee)
+![Financials](https://github.com/user-attachments/assets/4332ef39-5bbc-4243-adfc-f8f290225463)
+
 
 
 ## Impact Business model
