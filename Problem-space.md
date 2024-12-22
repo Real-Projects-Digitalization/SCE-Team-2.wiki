@@ -1,5 +1,6 @@
 ![problem](https://github.com/user-attachments/assets/b0758949-e0ee-46e3-991f-1fc25b6730a9)
 ***
+Jump to
 [Defining problems](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space#defining-problems)
 [Ranking problems](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space#ranking-problems)
 [Interview guide](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space#interview-guide)
