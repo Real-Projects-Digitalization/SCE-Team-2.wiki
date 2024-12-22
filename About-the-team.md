@@ -1,3 +1,6 @@
+![Abouttheteam](https://github.com/user-attachments/assets/d75c5763-81e7-42f9-9a8e-50e47e5caf68)
+
+
 Welcome to the SCE-Team-2 and our product EasyKey
 
 ## Team Canvas
