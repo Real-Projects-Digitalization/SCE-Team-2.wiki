@@ -1,9 +1,10 @@
-Clear Messaging through the Brands name:
+## Clear Messaging through the Brands name:
 The name "EasyKey" gives off simplicity and usability, which are especially important for older users who feel intimidated by today´s technology. It directly implies that the product simplifies access, through a Key to their digital world.
 
-We focus on a User-Friendly Design:
+## User-Friendly Design:
 Older people often value simple solutions and something the can actually hold in their hands, thats why EasyKey is an actual key and not just a software.
 
+## Marketing channels
 We want to focus on Social Media, especially TikTok and Instagram to target a younger audience who will then influence older family members (grandma, grandpa) offline. By creating engaging content like quick product demos, relatable humor, and security tips, we encourage younger users to share EasyKey and recommend it as the ideal password solution for their loved ones.
 
 
