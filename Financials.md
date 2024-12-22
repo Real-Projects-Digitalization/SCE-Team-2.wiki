@@ -1,5 +1,8 @@
 Having a good product isn't everything, it needs to make money.
 
+## Impact Business model
+<img width="1200" alt="Screenshot 2024-12-21 at 20 09 06" src="https://github.com/user-attachments/assets/ae61e5ee-fefd-44db-939e-fba5680d73a2" />
+
 ## TAM SAM SOM
 ![SCE - TAM SAM SOM-2](https://github.com/user-attachments/assets/4cda938c-34a5-42a8-898a-4006311f0d30)
 
@@ -24,5 +27,10 @@ For our product to be used the user requires access to digital services, so we o
 
 
 
-
+## Source
 For more in-depth calculations download the [EasyKey Calculations.xlsx](https://github.com/user-attachments/files/18219257/EasyKey.Calculations.xlsx)
+
+https://www.un.org/development/desa/dspd/wp-content/uploads/sites/22/2023/01/WSR_2023_Chapter_Key_Messages.pdf
+
+https://www.statista.com/statistics/617136/digital-population-worldwide/#:~:text=As%20of%20October%202024%2C%20there,population%2C%20were%20social%20media%20users.
+
