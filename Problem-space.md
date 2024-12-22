@@ -55,6 +55,8 @@ Questions list:
 
 Following the interviews, our prior assumptions were reaffirmed, passwords are a problem, burden, especially for older people.
 
+If you want to learn more a about our Interviews and Research jump to [Interviews and research](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Interviews-and-research)
+
 ## 5 why's
 
 A important struggle for older people was not just passwords, but generally functioning in the contexts of a digital world.
