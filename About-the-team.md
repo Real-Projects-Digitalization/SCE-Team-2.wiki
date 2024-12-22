@@ -13,7 +13,7 @@ Jump to [Team Canvas](https://github.com/Real-Projects-Digitalization/SCE-Team-2
 
 EasyKey is the product derived by the dedicated efforts of SCE-Team-2.
 
-**Benaja Miehling:**
+**Benaja Miehling:** Benaja, currently pursuing a Bachelor degree in Tourism Management at the University of applied Science in Munich, is the creative in the group project, bringing new perspectives and ideas to the table. With experience gained through an internship in marketing focused on social media, where she still works, Benaja has developed a great understanding of content creation, audience engagement, and digital strategies. Her ability to understand what the needs and wants of a customer is, how to make a brand appealing and desirable, and how to market a product, was really important in the project.
 
 **Elena Sushansky:** Elena chose the role of manager because she like to keep track of projects and ensure that all tasks are organised and implemented efficiently. She am particularly good at communication and coordination, and sees it as her strength to motivate team members and make targeted use of their individual skills. As a manager, She was able to ensure that we as a team clearly defined our goals, met deadlines and successfully implemented our ideas.
 
