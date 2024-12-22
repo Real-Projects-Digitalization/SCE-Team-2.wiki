@@ -31,5 +31,11 @@ put research stuff here, summary and a link to doc
 * Participants with moderate to advanced IT knowledge feel better informed about password security, while others often expressed uncertainty.
 
 
-Excel[intervie consolidated.xlsx](https://github.com/user-attachments/files/18221628/intervie.consolidated.xlsx)
-Document
+For more details try our Excel[intervie consolidated.xlsx](https://github.com/user-attachments/files/18221628/intervie.consolidated.xlsx)
+
+or read the entire Interviews 
+[Interview Guide.docx](https://github.com/user-attachments/files/18221753/Interview.Guide.docx)
+[all interviews.docx](https://github.com/user-attachments/files/18221748/all.interviews.docx)
+[Interview List_1.docx](https://github.com/user-attachments/files/18221750/Interview.List_1.docx)
+[Interview List_2.docx](https://github.com/user-attachments/files/18221751/Interview.List_2.docx)
+[Interview List_3.docx](https://github.com/user-attachments/files/18221752/Interview.List_3.docx)
