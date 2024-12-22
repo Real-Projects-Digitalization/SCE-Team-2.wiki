@@ -10,8 +10,8 @@ Jump to [Process](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wik
 ***
 
 ## Process 
-We went through multiple options, our first idea was a password manager, with the realisation that there are countless softwares even free ones on the market, the main goal was to understand we need something unique. A teaching tool for password management was an idea, however, no one wants to be told that they're doing it wrong and that this is how theyre supposed to do it, so we scrapped that. But passwords, the annoyance of remembering them, the burden of resetting them and everything else regarding passwords was constantly our main key point, how do we solve the password dilemma whilst at the same time having something unique, and truly be an aid. Out of the blue came the idea of a haptic solution.
-This went through many iterations, NFC solutions, bluetooth, a box that you connect to that unlock all your devices and services,.......
+We went through multiple options, our first idea was a password manager, with the realisation that there are countless softwares even free ones on the market, the main goal was to understand we need something unique. A teaching tool for password management was an idea, however, no one wants to be told that they're doing it wrong, and that this is how they're supposed to do it, so we scrapped that. But passwords, the annoyance of remembering them, the burden of resetting them and everything else regarding passwords was constantly our main key point, how do we solve the password dilemma whilst at the same time having something unique, and truly be an aid. Out of the blue came the idea of a haptic solution.
+This went through many iterations, NFC solutions, bluetooth, a box that you connect to that unlock all your devices and services, in the next steps, how we came up with the solution of a key will be addressed.
 
 ## Map
 It was vital to assess our Goal and Subgoals for further progress, the main Goal which is also reflective of our initial Goals was, creating something easy to use whilst at the same time ensuring online security.
