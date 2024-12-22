@@ -23,3 +23,7 @@
 ![23](https://github.com/user-attachments/assets/2502ff95-2f27-4c1a-96f9-2abee3aa4e10)
 ![24](https://github.com/user-attachments/assets/d854d7e0-1607-4950-a4d6-ec17a6a6e43d)
 ![25](https://github.com/user-attachments/assets/94c6b32e-662a-478d-b2bb-73c43dcd11a3)
+
+
+
+Lets start exploring the [problem space](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space)
