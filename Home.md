@@ -29,8 +29,6 @@ In today’s digital age, the rapid evolution of technology has left many older 
 
 * Users struggle to navigate systems that lack intuitive design.
 
-* Heightened Security Risks:
-
 * Password fatigue and poor security practices expose users to potential breaches.
 
 * The difficulty of creating and managing strong, unique passwords increases vulnerability.
