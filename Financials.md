@@ -1,4 +1,5 @@
-Having a good product isn't everything, it needs to make money.
+![Press Release Docs Banner in Blue Pink Bold Style-3](https://github.com/user-attachments/assets/a5d12702-a630-4497-98a2-20f50ff90be1)
+
 
 ## Impact Business model
 
