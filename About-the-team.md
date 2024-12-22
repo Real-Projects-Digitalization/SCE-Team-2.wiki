@@ -1,6 +1,6 @@
 ![Abouttheteam](https://github.com/user-attachments/assets/d75c5763-81e7-42f9-9a8e-50e47e5caf68)
 ***
-Welcome to the SCE-Team-2 and our product EasyKey
+Welcome to the SCE-Team-2 and our product EasyKey.
 
 Jump to [Team Canvas](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/About-the-team#team-canvas)
 [The Team](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/About-the-team#the-team)
@@ -9,13 +9,11 @@ Jump to [Team Canvas](https://github.com/Real-Projects-Digitalization/SCE-Team-2
 ## Team Canvas
 ![SCE - Team Canvas](https://github.com/user-attachments/assets/e12b9feb-73e8-4904-a702-6a4c0d71a1f3)
 
-About us:
-
 ## The Team
 
 EasyKey is the product derived by the dedicated efforts of SCE-Team-2.
 
-**Benaja Miehling:
+**Benaja Miehling:**
 
 **Elena Sushansky:** Elena chose the role of manager because she like to keep track of projects and ensure that all tasks are organised and implemented efficiently. She am particularly good at communication and coordination, and sees it as her strength to motivate team members and make targeted use of their individual skills. As a manager, She was able to ensure that we as a team clearly defined our goals, met deadlines and successfully implemented our ideas.
 
