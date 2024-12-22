@@ -1,3 +1,4 @@
+![solution](https://github.com/user-attachments/assets/90d9be72-6313-428d-a461-cac14b2e3c65)
 Now that we really understood our target group, the problems they have, we needed to work on how to solve the problem.
 
 ## Process 
