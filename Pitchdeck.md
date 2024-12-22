@@ -29,4 +29,4 @@
 
 
 
-Lets start exploring the [problem space](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space)
+Lets start exploring the [problem space](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space) or jump [back to the top](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Pitchdeck)
