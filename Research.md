@@ -40,3 +40,33 @@ or read the entire Interviews
 [Interview List_1.docx](https://github.com/user-attachments/files/18221750/Interview.List_1.docx)
 [Interview List_2.docx](https://github.com/user-attachments/files/18221751/Interview.List_2.docx)
 [Interview List_3.docx](https://github.com/user-attachments/files/18221752/Interview.List_3.docx)
+
+other sources:
+
+https://us.norton.com/blog/privacy/password-manager-security
+
+https://www.passwordmanager.com/password-manager-trust-survey/
+
+https://www.forbes.com/advisor/business/are-password-managers-safe/
+
+https://cispa.de/en/passwordmanager
+
+https://www.security.org/digital-safety/password-manager-annual-report/
+
+https://www.pcmag.com/articles/more-people-than-ever-are-using-password-managers-you-should-be-too
+
+https://www.ndss-symposium.org/wp-content/uploads/2018/03/08-why-do-people-adopt-or-reject-smartphone-password-managers.pdf
+
+https://www.usenix.org/system/files/sec21-ray.pdf
+
+https://de.statista.com/statistik/daten/studie/1479490/umfrage/umfrage-ueber-die-meistgenutze-cybersicherheitsmassnahmen/
+
+https://www.dashlane.com/blog/password-security-best-practices
+
+https://www.fortinet.com/blog/industry-trends/password-day-password-security-best-practices
+
+https://internationalsecurityjournal.com/password-security/
+
+https://www.keepersecurity.com/blog/2022/09/14/why-is-password-security-important/
+
+https://www.proofpoint.com/us/threat-reference/password-protection
