@@ -1,3 +1,7 @@
+
+![397939160-7dde2128-d041-45be-9e10-abc812ae62ee](https://github.com/user-attachments/assets/c41caa2c-4736-4b88-9ee3-d82650a133d8)
+
+
 ### Table of contents
 
 ### [Home](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki)
