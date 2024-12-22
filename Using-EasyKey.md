@@ -1,5 +1,9 @@
 ![using](https://github.com/user-attachments/assets/0b13deaa-79af-4b7e-8125-f134e545ec3f)
-
+***
+Jump to [Setting EasyKey up](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Using-EasyKey#setting-easykey-up)
+[User account](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Using-EasyKey#user-account)
+[Using EasyKey](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Using-EasyKey#using-easykey)
+***
 
 ## Setting EasyKey up
 ![11](https://github.com/user-attachments/assets/3a265245-cdf1-49db-b27b-6b86c6dbb711)
