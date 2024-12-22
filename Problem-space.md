@@ -71,8 +71,8 @@ We sorted quotes but also put our selves in the position of our target group to 
 
 
 
-
-In the next chapter we explore how we solved the problem. 
+***
+Now that we understand the problem, in the next chapter we explore how we solved the problem. 
 Jump to the [Solution space](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Solution-space)
 
 
