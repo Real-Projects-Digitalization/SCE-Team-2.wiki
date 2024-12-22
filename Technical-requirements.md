@@ -1,3 +1,5 @@
+![easykeysuite](https://github.com/user-attachments/assets/72c168b6-a838-46bc-bccd-e5c77b205ba5)
+
 # EasyKey Suite: Overview and Technical Specifications
 
 ## 1. Applications and Features
