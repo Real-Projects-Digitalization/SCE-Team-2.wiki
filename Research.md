@@ -1,4 +1,4 @@
-put research stuff here, summary and a link to doc
+# Interviews 
 
 ## 1. Password Usage and Memory:
 
@@ -41,32 +41,20 @@ or read the entire Interviews
 [Interview List_2.docx](https://github.com/user-attachments/files/18221751/Interview.List_2.docx)
 [Interview List_3.docx](https://github.com/user-attachments/files/18221752/Interview.List_3.docx)
 
-other sources:
 
-https://us.norton.com/blog/privacy/password-manager-security
+## Research
 
-https://www.passwordmanager.com/password-manager-trust-survey/
+**Key takeaways**
 
-https://www.forbes.com/advisor/business/are-password-managers-safe/
+Password Management Concerns: A significant percentage of Americans struggle with password overload, with many prioritizing ease over security [Pew Research](https://www.pewresearch.org/short-reads/2023/10/18/key-findings-about-americans-and-data-privacy/)
 
-https://cispa.de/en/passwordmanager
+Adoption of Password Managers: While password managers improve security, adoption is hindered by trust issues and concerns about usability [CISPA](https://cispa.de/en/passwordmanager), [NDSS](https://www.ndss-symposium.org/wp-content/uploads/2018/03/08-why-do-people-adopt-or-reject-smartphone-password-managers.pdf).
 
-https://www.security.org/digital-safety/password-manager-annual-report/
+Security Features: Strong encryption, multi-factor authentication, and end-to-end protection are crucial for user trust [Dashlane](https://www.dashlane.com/blog/password-security-best-practices), [Security.org](https://www.security.org/digital-safety/password-manager-annual-report/).
 
-https://www.pcmag.com/articles/more-people-than-ever-are-using-password-managers-you-should-be-too
+Transparency Matters: Users feel more secure when they understand how their data is protected [Dashlane](https://www.dashlane.com/blog/password-security-best-practices).
 
-https://www.ndss-symposium.org/wp-content/uploads/2018/03/08-why-do-people-adopt-or-reject-smartphone-password-managers.pdf
+Common Password Behaviors: Despite knowing better, many users engage in risky password habits due to convenience [Pew](https://www.pewresearch.org/short-reads/2023/10/18/key-findings-about-americans-and-data-privacy/), [PasswordManager.com](https://www.passwordmanager.com/password-manager-trust-survey/).
 
-https://www.usenix.org/system/files/sec21-ray.pdf
 
-https://de.statista.com/statistik/daten/studie/1479490/umfrage/umfrage-ueber-die-meistgenutze-cybersicherheitsmassnahmen/
-
-https://www.dashlane.com/blog/password-security-best-practices
-
-https://www.fortinet.com/blog/industry-trends/password-day-password-security-best-practices
-
-https://internationalsecurityjournal.com/password-security/
-
-https://www.keepersecurity.com/blog/2022/09/14/why-is-password-security-important/
-
-https://www.proofpoint.com/us/threat-reference/password-protection
+26% of Americans experienced fraudulent charges on their debit or credit cards in 2023. Additionally, 70% of Americans feel overwhelmed by the number of passwords they need to manage, with 45% anxious about their password strength. Notably, 58% rely on memory for password management, and 42% prioritize ease of remembering over security. Despite knowing the risks, many continue risky behaviors due to a lack of immediate consequences.
