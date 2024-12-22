@@ -1,6 +1,7 @@
 ![Financials](https://github.com/user-attachments/assets/4332ef39-5bbc-4243-adfc-f8f290225463)
 ***
 Jump to [Impact Business model](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Financials#impact-business-model)
+[Pricing Model](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Financials#pricing-model)
 [TAM SAM SOM](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Financials#tam-sam-som)
 [Funding Estimates](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Financials#funding-estimates)
 [Source](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Financials#source)
