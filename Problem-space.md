@@ -12,7 +12,7 @@ Jump to
 ## Defining problems
 
 We started by thinking of problems, that we have experienced but also that we've seen others have.
-old one add new one
+
 ![SCE - Problems-2](https://github.com/user-attachments/assets/cb32fc08-ca27-444f-8232-ef01a0b6fa94)
 
 
