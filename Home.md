@@ -51,7 +51,7 @@ Simple Setup:
 
 Automatic Login:
 
-* Say goodbye to juggling passwords. easyKey ensures seamless, secure logins every time.
+* Say goodbye to juggling passwords. EasyKey ensures seamless, secure logins every time.
 
 Safe & Secure:
 
@@ -93,7 +93,7 @@ Here’s how easyKey integrates simplicity with security:
 
 * Plug & Play: Insert the device into your system’s USB port.
 
-* Set Up Quickly: Follow an intuitive wizard to sync accounts and preferences.
+* Set Up Quickly: Follow an intuitive guide to save accounts and preferences.
 
 * Enjoy Seamless Access: Automatic, secure logins become your new normal.
 ***
