@@ -1,7 +1,12 @@
 ![easykeysuite](https://github.com/user-attachments/assets/72c168b6-a838-46bc-bccd-e5c77b205ba5)
-
-# EasyKey Suite: Overview and Technical Specifications
-
+***
+# Overview and Technical Specifications
+Jump to [1. Applications and Features](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Technical-requirements#1-applications-and-features)
+[2. Technical Requirements](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Technical-requirements#2-technical-requirements)
+[3. Development and Testing Tools](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Technical-requirements#3-development-and-testing-tools)
+[4. Deployment and Maintenance](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Technical-requirements#4-deployment-and-maintenance)
+[5. Special Considerations](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Technical-requirements#5-special-considerations)
+***
 ## 1. Applications and Features
 
 ### 1.1. Password Management ("PasswordVault")
