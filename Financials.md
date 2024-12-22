@@ -94,3 +94,6 @@ https://www.un.org/development/desa/dspd/wp-content/uploads/sites/22/2023/01/WSR
 
 https://www.statista.com/statistics/617136/digital-population-worldwide/#:~:text=As%20of%20October%202024%2C%20there,population%2C%20were%20social%20media%20users.
 
+***
+
+Jump to the next chapter: [Marketing](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Marketing)
