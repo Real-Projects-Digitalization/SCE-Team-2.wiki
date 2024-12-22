@@ -25,6 +25,5 @@ EasyKey is the product derived by the dedicated efforts of SCE-Team-2.
 
 
 
-
 ***
 Jump to the [pitchdeck](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Pitchdeck)
