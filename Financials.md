@@ -126,26 +126,26 @@ Increase digital accessibility for older adults and individuals with cognitive c
 
 * This pricing structure is both strategic and customer-focused, ensuring EasyKey achieves market penetration, customer loyalty, and long-term revenue growth. Here’s why this concept works:
 
-**1. Low Initial Price Lowers Barriers to Entry**
+### 1. Low Initial Price Lowers Barriers to Entry
 * A one-time payment of €49.99 for two years provides excellent value to potential customers, making it easier for them to commit without the perception of ongoing costs.
 * Older adults and caregivers, who are often price-sensitive, will view the upfront cost as a manageable investment in exchange for significant utility and peace of mind.
 
-**2. Extended Trial Period Ensures Product Adoption**
+### 2. Extended Trial Period Ensures Product Adoption
 * By offering a full two years of service without additional charges, customers have sufficient time to integrate EasyKey into their daily routines and become reliant on it.
 * Builds customer loyalty by demonstrating value over a long period.
 * Allows EasyKey to refine the user experience based on feedback and improve satisfaction, increasing the likelihood of retention.
 
-**3. Encourages Habit Formation**
+### 3. Encourages Habit Formation
 * A two-year commitment provides enough time for users to establish habits around EasyKey. Once integrated into their lives, users are less likely to stop using the product after the initial period.
 * Habitual use builds emotional attachment, positioning EasyKey as an essential tool.
 * Users become more invested in the ecosystem, such as linking it to critical services like healthcare portals or banking.
 
-**4. Long-Term Revenue through Subscription Fees**
+### 4. Long-Term Revenue through Subscription Fees
 * After two years, a €5/month fee represents a small, recurring cost that users are more likely to accept because they’ve already experienced the product’s benefits.
 * Predictable recurring revenue supports EasyKey’s scalability and sustainability.
 * High retention rates result in a growing base of loyal, paying subscribers.
 
-**5. Aligns with Market Expectations**
+### 5. Aligns with Market Expectations
 * The initial price resembles a traditional hardware purchase, while the subsequent subscription fee aligns with modern service-based models.
 * This hybrid approach appeals to both older demographics, who may prefer one-time purchases, and younger caregivers, who are familiar with subscriptions.
 
@@ -154,7 +154,6 @@ EasyKey's pricing model of €49.99 for two years, followed by €5/month, is an
 ## TAM SAM SOM
 ![SCE - TAM SAM SOM-2](https://github.com/user-attachments/assets/4cda938c-34a5-42a8-898a-4006311f0d30)
 
-Having already defined our target demographic we had to narrow it down further.
 
 ### TAM (Total Addressable Market)
 **Target Demographic:**
