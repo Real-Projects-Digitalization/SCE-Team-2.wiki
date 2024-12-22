@@ -35,7 +35,7 @@ The original concept was a box that stores your password and is connected to the
 
 ## Unique value proposition 
 To sell is to understand what the benefits and reasons to buy EasyKey are.
-The main keypoints were Confidence, Convenience & Simplicity.
+The main keypoints were Confidence - we need to build trust in our product, Convenience - a straightforward usability that doesn't require further teaching & Simplicity - a product that is simple and easy to use.
 ![SCE - Value proposition-2](https://github.com/user-attachments/assets/4d39aa49-863d-4fb1-8300-a6bb6e51df47)
 
 
