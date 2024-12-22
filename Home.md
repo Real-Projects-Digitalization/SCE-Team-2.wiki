@@ -124,3 +124,6 @@ email email email email
 
 
 Thank you for joining us on this journey to make technology accessible and secure for everyone!
+
+
+Learn more [about the team](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/About-the-team)
