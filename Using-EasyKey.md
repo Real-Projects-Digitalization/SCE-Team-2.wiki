@@ -14,7 +14,7 @@
 
 It is necessary to have an uncomplicated process when using EasyKey, reflective of our mantra "Plug, Cick, Done!" it should be a seamless journey.
 
-To understand what steps the user goes through and create a lean journey is important.
+To understand what steps the user goes through and create a lean journey and address potential hiccups that might be faced to create a truly plug and play process.
 ![SCE - Process select password](https://github.com/user-attachments/assets/62802e38-6624-424d-8717-310f8d346730)
 
 
