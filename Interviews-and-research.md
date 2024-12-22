@@ -1,5 +1,7 @@
 # Interviews 
 
+Based on our interviews the key takeaways were:
+
 ## 1. Password Usage and Memory:
 
 * Most participants use 5-15 passwords, with challenges in remembering them being common.
