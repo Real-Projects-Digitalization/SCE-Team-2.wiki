@@ -134,7 +134,7 @@ EasyKey is the product derived by the dedicated efforts of SCE-Team-2.
 
 **Philip Krieg:** Philip is currently pursuing a degree in Information Systems at the Munich University of Applied Sciences, combining a strong foundation in technology with economic expertise. His professional experience includes a year-long position as a web developer and a working student role in digital analytics, where he honed his problem-solving abilities, communication skills, and the capacity to work effectively in teams. Additionally, his training as a Technical Assistant and qualification as an IT Technician provided him with comprehensive IT knowledge and a focus on applying technical solutions to economic challenges.
 
-Contact
+## Contact
 
 Unlock your digital life with easyKey! For questions, feedback, or collaborations, contact us:
 
