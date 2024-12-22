@@ -7,10 +7,61 @@ Having a good product isn't everything, it needs to make money.
 ![SCE - TAM SAM SOM-2](https://github.com/user-attachments/assets/4cda938c-34a5-42a8-898a-4006311f0d30)
 
 Having already defined our target demographic we had to narrow it down further.
-* TAM: The Global population of +65.
-For our product to be used the user requires access to digital services, so we only concentrated on the population that has access to internet.
-* SAM: for a more concentrated market pool, spending incentives, opportunities but also an increased usage of digital services, and not just the possibility of said usability is important, so we redefined the boundaries to be wealthier western and westernised countries.
-* SOM: For marketing and reach purposes starting with a global launch is almost bound to fail, being a German Startup, the D-A-CH region is essential. With the realistic assumption of capturing 0.1% post launch we amount to 22.000 Users.
+
+### TAM (Total Addressable Market)
+**Target Demographic:**
+
+Older adults aged 65+ globally
+**Key Statistics:**
+Global population aged 65+ in 2024: ~761 million
+67.5% of the global population has access to the internet, equating to approximately 513 million older adults with internet access.
+Of this group, 50% are estimated to need or already use digital services, bringing the potential market size to about 208.5 million users.
+
+**Revenue Estimate for TAM:**
+
+5 EUR/month, potential TAM revenue is:
+208.5 million users × 5 EUR/month = 1.0425 billion EUR/month
+Yearly, this equates to approximately 12.51 billion EUR in total addressable market revenue.
+
+The TAM represents the total global market opportunity for EasyKey, highlighting the massive potential across older adults with internet access who face technological challenges. This expansive view is crucial for demonstrating the global relevance of EasyKey, showing the breadth of the market. The TAM sets the vision for where EasyKey could ultimately grow, positioning it as a high-impact, scalable solution to an aging population's digital accessibility needs.
+
+### SAM (Serviceable Available Market)
+**Target Region:**
+
+Focus on high-income countries like North America, the EU, and Japan, where older adults are more likely to use digital services.
+**Population Estimate:**
+Older adults aged 65+ in high-income regions: 198 million.
+It is estimated that 50% of this group faces technology challenges and could benefit from EasyKey.
+This results in approximately 100 million potential users in these regions.
+
+**Revenue Estimate for SAM:**
+
+5 EUR/month, SAM revenue estimate is:
+100 million users × 5 EUR/month = 500 million EUR/month
+Yearly, this equates to approximately 6 billion EUR in serviceable available market revenue.
+
+The SAM narrows the scope from a global market to focus on high-income countries, which are more likely to have the technological infrastructure and user willingness to adopt EasyKey. By targeting this group, EasyKey can avoid the logistical and market-access challenges of low-income countries, where digital adoption among older adults may be less prevalent. This refined focus enables a more strategic approach to customer acquisition and resource allocation, making the market more tangible and realistic in the short to mid-term.
+
+### SOM (Serviceable Obtainable Market)
+
+**Target Region:**
+
+Focus on the D-A-CH region (Germany, Austria, Switzerland).
+
+**Population Estimate:**
+Older adults aged 65+ in D-A-CH: 22 million.
+
+**Revenue Estimate for SOM:**
+
+5 EUR/month, the SOM revenue estimate is:
+220,000 users × 5 EUR/month = 1.1 million EUR/month
+Yearly, this equates to 13.2 million EUR in serviceable obtainable market revenue.
+For an even more conservative estimate (capturing only 0.01% of the SAM), the revenue could be:
+
+22,000 users × 5 EUR/month = 110,000 EUR/month
+**Yearly, this equates to 1.32 million EUR in SOM revenue.**
+
+The SOM represents the portion of the SAM EasyKey realistically expects to capture in the early stages. By focusing on the D-A-CH region, which has high digital engagement, EasyKey is well-positioned to succeed in these markets. The assumption of 0.1% market penetration is realistic for EasyKey in its initial phase, allowing for steady growth and gradual scaling. This smaller, more focused market allows for better resource management and more targeted marketing efforts, helping EasyKey build brand recognition and gain traction before expanding further.
 
 ## Funding Estimates
 
