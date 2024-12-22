@@ -7,11 +7,16 @@ Older people often value simple solutions and something the can actually hold in
 ## Marketing channels
 We want to focus on Social Media, especially TikTok and Instagram to target a younger audience who will then influence older family members (grandma, grandpa) offline. By creating engaging content like quick product demos, relatable humor, and security tips, we encourage younger users to share EasyKey and recommend it as the ideal password solution for their loved ones.
 
-
-
 ![social media easykey bild](https://github.com/user-attachments/assets/d84b7c3d-f734-4a88-b2f5-d188e70e44d0)
 
 ![easykey social media bild 2](https://github.com/user-attachments/assets/38108f33-53a4-4540-9181-c52a0bf20d92)
+
+## Press release
+
+A press release helps visualise a launch and how it could possibly enter the market, from the perception of consumers as well as possible investors.
+
+![1](https://github.com/user-attachments/assets/3b48b178-9865-481d-98af-23b1d78d5851)
+![2](https://github.com/user-attachments/assets/c530719a-3ff5-4fe0-96bc-dbafe1df2694)
 
 ## Storyboard
 
