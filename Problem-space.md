@@ -71,7 +71,11 @@ We sorted quotes but also put our selves in the position of our target group to 
 
 ![SCE - Empathy map](https://github.com/user-attachments/assets/47856feb-fea9-462d-b6a5-b718b0ee52f3)
 
+## Further feeling
 
+now that we had a clear overview of our demographics emotions and feelings we put pulled out the 4 key, and most frequent opinions and feelings.
+
+![SCE - Understanding old](https://github.com/user-attachments/assets/493fabe1-69b7-407f-aa51-7d271b24ccc9)
 
 ***
 Now that we understand the problem, in the next chapter we explore how we solved the problem. 
