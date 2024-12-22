@@ -8,7 +8,7 @@ Jump to [Impact Business model](https://github.com/Real-Projects-Digitalization/
 
 ## Impact Business model
 
-The EasyKey impact business model combines a clear and actionable understanding of the challenges faced by our target audience with strategic partnerships and resource allocation. The emphasis on accessibility, simplicity, and security throughout the product design and delivery process ensures that both the social and business aspects are aligned, making your startup well-positioned for long-term success.
+The EasyKey impact business model combines a clear and actionable understanding of the challenges faced by our target audience with strategic partnerships and resource allocation. The emphasis on accessibility, simplicity, and security throughout the product design and delivery process ensures that both the social and business aspects are aligned, making our startup well-positioned for long-term success.
 
 <img width="1200" alt="Screenshot 2024-12-21 at 20 09 06" src="https://github.com/user-attachments/assets/ae61e5ee-fefd-44db-939e-fba5680d73a2" />
 
