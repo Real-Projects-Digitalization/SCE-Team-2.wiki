@@ -1,4 +1,5 @@
-Here we address the problems, how we defined & assessed them.
+![problem](https://github.com/user-attachments/assets/b0758949-e0ee-46e3-991f-1fc25b6730a9)
+
 
 ## Defining problems
 
