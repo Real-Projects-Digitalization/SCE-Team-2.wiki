@@ -56,7 +56,7 @@ A important struggle for older people was not just passwords, but generally func
 ![SCE - 5 Why's](https://github.com/user-attachments/assets/5e2ce4a9-6071-4c36-b24a-4d6e5af24452)
 
 
-## Empathy
+## Empathy Map
 
 now that we understood our demographic, it was vital to really assess how affected they are.
 We sorted quotes but also put our selves in the position of our target group to set a emotional guide.
