@@ -6,6 +6,8 @@ Jump to [Setting EasyKey up](https://github.com/Real-Projects-Digitalization/SCE
 ***
 
 ## Setting EasyKey up
+
+setting up your account should be as simple as possible, with visual aids, and optional assistance, with ideally as few steps as possible.
 ![11](https://github.com/user-attachments/assets/3a265245-cdf1-49db-b27b-6b86c6dbb711)
 ![12](https://github.com/user-attachments/assets/38af7c5e-31d8-4638-b2f6-c54c887e243e)
 ![13](https://github.com/user-attachments/assets/46e5f074-dabf-427a-b20d-d32762ee5774)
