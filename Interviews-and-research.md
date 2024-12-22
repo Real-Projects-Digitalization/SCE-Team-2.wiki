@@ -1,8 +1,9 @@
 ![inteviews](https://github.com/user-attachments/assets/7e2a7493-9b09-4eee-a005-a01d16752b8d)
 
 
-# Interviews 
+##  Interview results 
 
+We conducted personal 1 on 1 interviews with a wide range of potential customers.
 Based on our interviews the key takeaways were:
 
 ## 1. Password Usage and Memory:
