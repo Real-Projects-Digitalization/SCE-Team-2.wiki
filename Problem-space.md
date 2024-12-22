@@ -5,6 +5,7 @@
 [Interview guide](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space#interview-guide)
 [5 why's](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space#5-whys)
 [Empathy Map](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space#empathy-map)
+[Key feelings](https://github.com/Real-Projects-Digitalization/SCE-Team-2/wiki/Problem-space#key-feelings)
 ***
 
 ## Defining problems
@@ -71,7 +72,7 @@ We sorted quotes but also put our selves in the position of our target group to 
 
 ![SCE - Empathy map](https://github.com/user-attachments/assets/47856feb-fea9-462d-b6a5-b718b0ee52f3)
 
-## Further feeling
+## Key feelings
 
 now that we had a clear overview of our demographics emotions and feelings we put pulled out the 4 key, and most frequent opinions and feelings.
 
