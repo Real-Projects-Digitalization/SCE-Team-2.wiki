@@ -1,4 +1,3 @@
-# Solution space
 Now that we really understood our target group, the problems they have, we needed to work on how to solve the problem.
 
 ## Process 
