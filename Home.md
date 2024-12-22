@@ -124,7 +124,7 @@ EasyKey offers a solution crafted with care, combining advanced technology with 
 
 ## Contact
 
-Unlock your digital life with easyKey! For questions, feedback, or collaborations, contact us:
+Unlock your digital life with EasyKey! For questions, feedback, or collaborations, contact us:
 
 Email: ckelly@hm.edu
 
